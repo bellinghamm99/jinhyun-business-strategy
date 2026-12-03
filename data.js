@@ -3,7 +3,7 @@ window.PORTFOLIO_DATA = {
   "timeline": [
     {
       "year": "2025 — NOW",
-      "company": "MAD ENGINE",
+      "company": "MADNGINE",
       "role": "Product Strategy · Game Economy & Analytics"
     },
     {
@@ -30,7 +30,7 @@ window.PORTFOLIO_DATA = {
   "career": [
     {
       "period": "2025.06 — PRESENT",
-      "company": "MAD ENGINE",
+      "company": "MADNGINE",
       "relatedProject": "night-crows",
       "role": "Global Business PM · Product & Analytics",
       "summary": "글로벌 B2C 게임 서비스의 이용자·경제 데이터를 분석하고 신규 서비스·시즌 콘텐츠 과제를 기획했습니다. 개발 조직과 글로벌 퍼블리셔 사이에서 실행안을 구체화하고 출시를 관리했습니다.",
@@ -128,7 +128,7 @@ window.PORTFOLIO_DATA = {
       "id": "night-crows",
       "index": "02",
       "title": "NIGHT CROWS GLOBAL",
-      "company": "MAD ENGINE",
+      "company": "MADNGINE",
       "period": "2025 — PRESENT",
       "category": "DATA INSIGHTS · PRODUCT STRATEGY",
       "image": "assets/projects/night-crows.jpg",
@@ -241,7 +241,7 @@ window.PORTFOLIO_DATA = {
       "id": "business-development",
       "index": "06",
       "title": "NEW BUSINESS & STRATEGY",
-      "company": "BLACKSTORM / MAD ENGINE",
+      "company": "BLACKSTORM / MADNGINE",
       "period": "2024 — 2026",
       "category": "MARKET INTELLIGENCE · NEW BUSINESS",
       "image": "assets/projects/business-development.jpg",
@@ -256,10 +256,10 @@ window.PORTFOLIO_DATA = {
       ],
       "contributions": [
         "[BLACKSTORM] 신규 MMORPG의 시장 경쟁력·BM·글로벌 출시 방향을 검토하여 투자 및 파트너십 제안 자료 구성",
-        "[MAD ENGINE] Web3 경쟁 MMORPG의 게임 경제·수익 모델·서비스 성과를 비교 분석하고 성공·실패 요인 및 시사점 도출",
-        "[MAD ENGINE] SUI 등 체인 인프라·생태계·수수료·온보딩 UX를 평가하여 신규 기술 도입의 기회와 리스크 정리",
-        "[MAD ENGINE] USDT·USDC 기반 결제와 디지털자산 UX 시나리오를 검토해 서비스 적용 시 고려사항 제안",
-        "[MAD ENGINE] 외부 블록체인 정책 변경에 따른 서비스 영향 가능성을 조기에 파악하고 퍼블리셔와 대응 방향 협의"
+        "[MADNGINE] Web3 경쟁 MMORPG의 게임 경제·수익 모델·서비스 성과를 비교 분석하고 성공·실패 요인 및 시사점 도출",
+        "[MADNGINE] SUI 등 체인 인프라·생태계·수수료·온보딩 UX를 평가하여 신규 기술 도입의 기회와 리스크 정리",
+        "[MADNGINE] USDT·USDC 기반 결제와 디지털자산 UX 시나리오를 검토해 서비스 적용 시 고려사항 제안",
+        "[MADNGINE] 외부 블록체인 정책 변경에 따른 서비스 영향 가능성을 조기에 파악하고 퍼블리셔와 대응 방향 협의"
       ],
       "note": "다른 회사·시기의 문서를 하나의 역량 갤러리로 묶었으며, 회사별 작성 시점은 작업물에 별도로 표기했습니다.",
       "businessImpact": "경쟁 환경과 기술 구조 분석을 통해 신사업 기회의 적합성, 도입 제약, 실행 리스크를 구조화하여 사업 검토와 협업 의사결정을 지원했습니다.",
