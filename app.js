@@ -124,7 +124,7 @@ function openProject(id) {
         <div class="eyebrow">03 / BUSINESS IMPACT</div>
         <h3>분석을 실행으로<span>.</span></h3>
         <p class="business-impact-description">${esc(p.businessImpact || p.result)}</p>
-        <p class="business-impact-relevance"><strong>BUSINESS S&P RELEVANCE</strong><span>${esc(p.businessRelevance || '')}</span></p>
+        <p class="business-impact-relevance"><strong>STRATEGIC PLANNING RELEVANCE</strong><span>${esc(p.businessRelevance || '')}</span></p>
       </section>
       <aside class="work-disclosure" aria-label="작업물 공개 범위 안내">
         <div class="work-disclosure-head"><span aria-hidden="true">ⓘ</span><span>ABOUT WORK SAMPLES</span></div>
