@@ -44,7 +44,7 @@ function renderTimeline() {
       <div class="timeline-company">${esc(item.company)}</div><div class="timeline-role">${esc(item.role)}</div></div>`).join('');
 }
 function relatedIds(item) {
-  const map = {'MAD ENGINE':['night-crows','business-development'], 'BLACKSTORM':['rememento','business-development'],
+  const map = {'MADNGINE':['night-crows','business-development'], 'BLACKSTORM':['rememento','business-development'],
     'WEMADE':['wemix'], 'XLGAMES':['archeworld','archeage'], 'BLIZZARD ENTERTAINMENT KOREA':[]};
   return map[item.company] || (item.relatedProject ? [item.relatedProject] : []);
 }
