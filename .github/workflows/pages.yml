@@ -1,6 +1,9 @@
 name: Publish Portfolio
 # Separate Business Strategy edition. Never publish unreviewed original company documents.
 on:
+  push:
+    branches:
+      - main
   workflow_dispatch:
 permissions:
   contents: read
